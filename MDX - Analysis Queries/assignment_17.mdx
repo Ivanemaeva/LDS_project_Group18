@@ -1,0 +1,14 @@
+WITH
+  MEMBER [Measures].[Anno precedente] AS
+    ( [Date].[Calendar].CurrentMember.Lag(1), [Measures].[Conteggio di Fact Event IS] )
+  MEMBER [Measures].[Variazione %] AS
+    IIF( IsEmpty([Measures].[Anno precedente]) OR [Measures].[Anno precedente] = 0,
+         NULL,
+         ( [Measures].[Conteggio di Fact Event IS] - [Measures].[Anno precedente] )
+         / [Measures].[Anno precedente] ),
+    FORMAT_STRING = "Percent"
+SELECT
+  { [Date].[Calendar].[Year].&[2023], [Date].[Calendar].[Year].&[2024] } ON COLUMNS,
+  NON EMPTY [Post].[Category].[Category].MEMBERS                         ON ROWS
+FROM [Group_ID_18_cube]
+WHERE ( [Measures].[Variazione %] )

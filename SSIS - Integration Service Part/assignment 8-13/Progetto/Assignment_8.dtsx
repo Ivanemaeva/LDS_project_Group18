@@ -1,0 +1,2313 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/10/2026 1:12:48 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-R32MOPC"
+  DTS:CreatorName="DESKTOP-R32MOPC\andre"
+  DTS:DTSID="{DCA51765-EAC4-45A2-8BE1-08021551C512}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1040"
+  DTS:ObjectName="Assignment_8"
+  DTS:PackageType="5"
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{57626537-3CA9-4435-B0EA-007C9C1A7E47}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{6387152D-A5D4-41F3-9DE8-9E0A71E264EE}"
+      DTS:ObjectName="131.114.50.57.Group_ID_18_DB.Group_ID_18">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_18;Initial Catalog=Group_ID_18_DB;Provider=MSOLEDBSQL19.1;Persist Security Info=True;Use Encryption for Data=Optional;Trust Server Certificate=True;Application Name=SSIS-Assignment_8_corretto-{6387152D-A5D4-41F3-9DE8-9E0A71E264EE}131.114.50.57.Group_ID_18_DB.Group_ID_18;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAANlPKlrozyUayuUQTV4NIiQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACGKWEubO8pPv6BuU2dUC3dpiE6Uck7av2jqziCvpk3ygAAAAAOgAAAAAIAACAAAADXRHIDKXwEG51pYdkwMpskC6C1ldFR42wCIVx51lARZiAAAACZ70FpEdFuWqiHUIcCEc7hfM8BhYLKXF2UU6IEXUKgYEAAAAA0LuiRH1UmK3QNd9aJU3PVTPD9HDp2JWYwWUMuOK1TUwxrys7gIEaTx8DjVli0Goo02GR/lO+j1PFQNMLXXJwW</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{507DC67D-6843-44F5-B8A3-5F0C0E2BB3CD}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Documenti\Python\lab DS\Progetto LAB DS\Progetto\assignment 8-13\assignment_8_post.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="user_key"
+              DTS:DTSID="{8E198B6B-8E64-4AF8-B180-A599D3732D34}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="150"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="username"
+              DTS:DTSID="{40875125-3240-499B-A283-7197089AA56D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="19"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_post_day"
+              DTS:DTSID="{02EB0988-2FB3-4EDF-B68C-724F694BEE61}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="19"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Tot_post_night"
+              DTS:DTSID="{55B553F5-5132-40AA-A162-D6A242DE98E3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="131"
+              DTS:DataPrecision="10"
+              DTS:DataScale="4"
+              DTS:TextQualified="True"
+              DTS:ObjectName="night_day_score_post"
+              DTS:DTSID="{37D3E9C1-4375-44DB-B34B-0F90635549AD}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{DD59893A-5913-44F4-9A7A-E63F50481CC0}"
+      DTS:ObjectName="Flat File Connection Manager 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Documenti\Python\lab DS\Progetto LAB DS\Progetto\assignment 8-13\assignment_8_like.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="user_key"
+              DTS:DTSID="{E1ECFC51-1628-4C2D-9B24-7D299DABF97F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="150"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="username"
+              DTS:DTSID="{E25D43ED-95BE-42E4-8944-270E7D21D176}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="19"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_like_day"
+              DTS:DTSID="{C0345D0A-114D-462E-A4A0-1AC5EA73144E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="19"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Tot_like_night"
+              DTS:DTSID="{26B78FF4-54CB-4118-82BF-32DC3DF2DDB1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="131"
+              DTS:DataPrecision="10"
+              DTS:DataScale="4"
+              DTS:TextQualified="True"
+              DTS:ObjectName="night_day_score_like"
+              DTS:DTSID="{878DF074-2308-40FF-B211-4E058271187D}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Attività Flusso di dati"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Attività Flusso di dati"
+      DTS:DTSID="{2B99497E-47F7-40DD-8F22-FAB25BEB9DB9}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Attività Flusso di dati"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Attività Flusso di dati\Calcola night_day_score_like"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="Calcola night_day_score_like"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata].Columns[tot_like_day]"
+                      cachedDataType="ui8"
+                      cachedName="tot_like_day"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata].Columns[Tot_like_night]"
+                      cachedDataType="ui8"
+                      cachedName="Tot_like_night"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_like_night]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output colonna derivata].Columns[night_day_score_like]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output colonna derivata].Columns[night_day_score_like]"
+                      name="night_day_score_like"
+                      precision="10"
+                      scale="4"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]} == (DT_UI8)0 ? NULL(DT_NUMERIC,10,4) : (DT_NUMERIC,10,4)((DT_R8)#{Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_like_night]} / #{Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">tot_like_day == (DT_UI8)0 ? NULL(DT_NUMERIC,10,4) : (DT_NUMERIC,10,4)((DT_R8)Tot_like_night / tot_like_day)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Calcola night_day_score_post"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="Calcola night_day_score_post"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata].Columns[tot_post_day]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_day"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata].Columns[Tot_post_night]"
+                      cachedDataType="ui4"
+                      cachedName="Tot_post_night"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_post_night]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output colonna derivata].Columns[night_day_score_post]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output colonna derivata].Columns[night_day_score_post]"
+                      name="night_day_score_post"
+                      precision="10"
+                      scale="4"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]} == (DT_UI8)0 ? NULL(DT_NUMERIC,10,4) : (DT_NUMERIC,10,4)((DT_R8)#{Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_post_night]} / #{Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">tot_post_day == (DT_UI8)0 ? NULL(DT_NUMERIC,10,4) : (DT_NUMERIC,10,4)((DT_R8)Tot_post_night / tot_post_day)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregazione;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;3"
+              description="Aggrega i dati con funzioni quali Media, Somma, Conta numeri, Max e Min. Ad esempio, raggruppare i dati per calcolare la somma delle vendite per prodotto o la media giornaliera delle visite."
+              name="Conta like giorno e notte per utente"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale di estensione della memoria consentita durante l'aggregazione. I valori validi sono compresi tra 1 e 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1]"
+                  name="Input aggregazione 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1].Columns[username]"
+                      cachedDataType="wstr"
+                      cachedLength="150"
+                      cachedName="username"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1].Columns[like_day]"
+                      cachedDataType="i4"
+                      cachedName="like_day"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1].Columns[like_night]"
+                      cachedDataType="i4"
+                      cachedName="like_night"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_night]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1]"
+                  name="Output aggregazione 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]"
+                      name="user_key">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]"
+                      dataType="wstr"
+                      length="150"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]"
+                      name="username">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]"
+                      dataType="ui8"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]"
+                      name="tot_like_day">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_day]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_like_night]"
+                      dataType="ui8"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_like_night]"
+                      name="Tot_like_night">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_night]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregazione;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;3"
+              description="Aggrega i dati con funzioni quali Media, Somma, Conta numeri, Max e Min. Ad esempio, raggruppare i dati per calcolare la somma delle vendite per prodotto o la media giornaliera delle visite."
+              name="Conta post giorno e notte per utente"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale di estensione della memoria consentita durante l'aggregazione. I valori validi sono compresi tra 1 e 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1]"
+                  name="Input aggregazione 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1].Columns[username]"
+                      cachedDataType="wstr"
+                      cachedLength="150"
+                      cachedName="username"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1].Columns[post_day]"
+                      cachedDataType="i4"
+                      cachedName="post_day"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1].Columns[post_night]"
+                      cachedDataType="i4"
+                      cachedName="post_night"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_night]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1]"
+                  name="Output aggregazione 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]"
+                      name="user_key">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]"
+                      dataType="wstr"
+                      length="150"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]"
+                      name="username">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]"
+                      name="tot_post_day">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_day]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">3</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                          name="CountDistinctScale">0</property>
+                        <property
+                          dataType="System.UInt32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                          name="CountDistinctKeys">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_post_night]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_post_night]"
+                      name="Tot_post_night">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_night]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">3</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                          name="CountDistinctScale">0</property>
+                        <property
+                          dataType="System.UInt32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                          name="CountDistinctKeys">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Destinazione file flat"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Destinazione file flat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Destinazione file flat"
+              localeId="1033"
+              name="Destinazione file flat"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifica se i dati verranno sovrascritti o accodati nel file di destinazione."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il testo da scrivere nel file di destinazione prima della scrittura dei dati."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="Quando il qualificatore di testo è abilitato, specifica se il qualificatore di testo nei dati scritti nel file di destinazione verrà o meno preceduto da un carattere di escape."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Destinazione file flat.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat]"
+                  hasSideEffects="true"
+                  name="Input destinazione file flat">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[user_key]"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[username]"
+                      cachedDataType="wstr"
+                      cachedLength="150"
+                      cachedName="username"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[username]"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[tot_post_day]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_day"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post_day]"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_post_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[Tot_post_night]"
+                      cachedDataType="ui4"
+                      cachedName="Tot_post_night"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[Tot_post_night]"
+                      lineageId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_post_night]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[night_day_score_post]"
+                      cachedDataType="numeric"
+                      cachedName="night_day_score_post"
+                      cachedPrecision="10"
+                      cachedScale="4"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[night_day_score_post]"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output colonna derivata].Columns[night_day_score_post]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[user_key]"
+                      dataType="i4"
+                      name="user_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[username]"
+                      dataType="wstr"
+                      length="150"
+                      name="username" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post_day]"
+                      dataType="ui4"
+                      name="tot_post_day" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[Tot_post_night]"
+                      dataType="ui4"
+                      name="Tot_post_night" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[night_day_score_post]"
+                      dataType="numeric"
+                      name="night_day_score_post"
+                      precision="10"
+                      scale="4" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Destinazione file flat 1"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Destinazione file flat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Destinazione file flat"
+              localeId="1033"
+              name="Destinazione file flat 1"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifica se i dati verranno sovrascritti o accodati nel file di destinazione."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il testo da scrivere nel file di destinazione prima della scrittura dei dati."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="Quando il qualificatore di testo è abilitato, specifica se il qualificatore di testo nei dati scritti nel file di destinazione verrà o meno preceduto da un carattere di escape."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Destinazione file flat 1.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat]"
+                  hasSideEffects="true"
+                  name="Input destinazione file flat">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[user_key]"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].Columns[username]"
+                      cachedDataType="wstr"
+                      cachedLength="150"
+                      cachedName="username"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[username]"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[username]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].Columns[tot_like_day]"
+                      cachedDataType="ui8"
+                      cachedName="tot_like_day"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[tot_like_day]"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[tot_like_day]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].Columns[Tot_like_night]"
+                      cachedDataType="ui8"
+                      cachedName="Tot_like_night"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[Tot_like_night]"
+                      lineageId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1].Columns[Tot_like_night]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].Columns[night_day_score_like]"
+                      cachedDataType="numeric"
+                      cachedName="night_day_score_like"
+                      cachedPrecision="10"
+                      cachedScale="4"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[night_day_score_like]"
+                      lineageId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output colonna derivata].Columns[night_day_score_like]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[user_key]"
+                      dataType="i4"
+                      name="user_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[username]"
+                      dataType="wstr"
+                      length="150"
+                      name="username" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[tot_like_day]"
+                      dataType="ui4"
+                      name="tot_like_day" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[Tot_like_night]"
+                      dataType="ui4"
+                      name="Tot_like_night" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat].ExternalColumns[night_day_score_like]"
+                      dataType="numeric"
+                      name="night_day_score_like"
+                      precision="10"
+                      scale="4" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\like giorno notte"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="like giorno notte"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata].Columns[day_part]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="day_part"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_day]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_day]"
+                      name="like_day"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]} == "Day" ? #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]} : NULL(DT_I4)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">day_part == "Day" ? user_key : NULL(DT_I4)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_night]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata].Columns[like_night]"
+                      name="like_night"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]} == "Night" ? #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]} : NULL(DT_I4)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">day_part == "Night" ? user_key : NULL(DT_I4)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Lookup dim_time"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Ricerca;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;6"
+              description="Crea un join delle colonne aggiuntive al flusso di dati cercando valori in una tabella. Ad esempio, creare un join della colonna 'employee id' alla tabella dei dipendenti per ottenere data di assunzione e nome del dipendente. Questa trasformazione è consigliata quando la memoria disponibile è sufficiente per la tabella di ricerca."
+              name="Lookup dim_time"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifica l'istruzione SQL che genera la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [Group_ID_18].[dim_time_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [Group_ID_18].[dim_time_IS]) [refTable]
+where [refTable].[time_key] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di connessione utilizzata per accedere al set di dati di riferimento."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di cache della tabella di ricerca."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il modo in cui la trasformazione Ricerca gestisce le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale della cache allocata per le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 32 bit."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 64 bit."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indica se fare riferimento ai metadati in un formato XML."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="time_key" dataType="DT_I2" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="hour_label" dataType="DT_WSTR" length="10" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="day_part" dataType="DT_WSTR" length="10" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifica l'elenco di identificatori di derivazione corrispondenti ai parametri utilizzati dall'istruzione SQL nella proprietà SQLCommand. Le voci nell'elenco sono separate da punti e virgola."
+                  name="ParameterMap">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determina se le chiavi duplicate nei dati di riferimento devono essere considerate come errori in caso di utilizzo della modalità di Full cache."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Lookup dim_time.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  description="Gestione connessione utilizzata per accedere ai dati di ricerca."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca]"
+                  name="Input ricerca">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca].Columns[time_key]"
+                      cachedDataType="i2"
+                      cachedName="time_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento a cui viene unita in join una colonna."
+                          name="JoinToReferenceColumn">time_key</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca]"
+                  errorOrTruncationOperation="Ricerca"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Output corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Copia colonna"
+                      length="10"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]"
+                      name="day_part"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn">day_part</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output nessuna corrispondenza ricerca]"
+                  description="Output ricerca che gestisce le righe senza voci corrispondenti nel set di dati di riferimento. Usare questo output quando la proprietà NoMatchBehavior è impostata su &quot;Invia le righe senza voci corrispondenti all'output nessuna corrispondenza&quot;."
+                  exclusionGroup="1"
+                  name="Output nessuna corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output errori ricerca]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Lookup dim_user"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Ricerca;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;6"
+              description="Crea un join delle colonne aggiuntive al flusso di dati cercando valori in una tabella. Ad esempio, creare un join della colonna 'employee id' alla tabella dei dipendenti per ottenere data di assunzione e nome del dipendente. Questa trasformazione è consigliata quando la memoria disponibile è sufficiente per la tabella di ricerca."
+              name="Lookup dim_user"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifica l'istruzione SQL che genera la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [Group_ID_18].[dim_user_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [Group_ID_18].[dim_user_IS]) [refTable]
+where [refTable].[user_key] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di connessione utilizzata per accedere al set di dati di riferimento."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di cache della tabella di ricerca."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il modo in cui la trasformazione Ricerca gestisce le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale della cache allocata per le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 32 bit."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 64 bit."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indica se fare riferimento ai metadati in un formato XML."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="user_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="username" dataType="DT_WSTR" length="150" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="follower_count" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="following_count" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="creation_date" dataType="DT_DBDATE" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifica l'elenco di identificatori di derivazione corrispondenti ai parametri utilizzati dall'istruzione SQL nella proprietà SQLCommand. Le voci nell'elenco sono separate da punti e virgola."
+                  name="ParameterMap">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determina se le chiavi duplicate nei dati di riferimento devono essere considerate come errori in caso di utilizzo della modalità di Full cache."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Lookup dim_user.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  description="Gestione connessione utilizzata per accedere ai dati di ricerca."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca]"
+                  name="Input ricerca">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento a cui viene unita in join una colonna."
+                          name="JoinToReferenceColumn">user_key</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca]"
+                  errorOrTruncationOperation="Ricerca"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Output corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Copia colonna"
+                      length="150"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca].Columns[username]"
+                      name="username"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn">username</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output nessuna corrispondenza ricerca]"
+                  description="Output ricerca che gestisce le righe senza voci corrispondenti nel set di dati di riferimento. Usare questo output quando la proprietà NoMatchBehavior è impostata su &quot;Invia le righe senza voci corrispondenti all'output nessuna corrispondenza&quot;."
+                  exclusionGroup="1"
+                  name="Output nessuna corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output errori ricerca]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Origine fact_event_IS"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Origine OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;7"
+              description="Origine OLE DB"
+              name="Origine fact_event_IS"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Numero di secondi prima del timeout di un comando. Il valore 0 indica nessun timeout."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica il nome dell'oggetto di database utilizzato per aprire un set di righe."
+                  name="OpenRowset">[Group_ID_18].[fact_event_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica la variabile contenente il nome dell'oggetto di database utilizzato per aprire un set di righe."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL da eseguire."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variabile che contiene il comando SQL da eseguire."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forza l'utilizzo del valore della proprietà DefaultCodePage per la descrizione di dati di tipo carattere."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la modalità utilizzata per accedere al database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mapping tra i parametri nel comando SQL e le variabili."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  description="Connessione di run-time OLE DB utilizzata per accedere al database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB]"
+                  name="Output origine OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[user_key]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]"
+                      name="user_key"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]"
+                      dataType="i2"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[time_key]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]"
+                      name="time_key"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[post_key]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]"
+                      name="post_key"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_type]"
+                      length="3"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]"
+                      name="event_type"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_id]"
+                      dataType="i8"
+                      name="event_id" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_type]"
+                      dataType="wstr"
+                      length="3"
+                      name="event_type" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[like_count]"
+                      dataType="i4"
+                      name="like_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[retruth_count]"
+                      dataType="i4"
+                      name="retruth_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[reply_count]"
+                      dataType="i4"
+                      name="reply_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[creation_count]"
+                      dataType="i4"
+                      name="creation_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[post_key]"
+                      dataType="i4"
+                      name="post_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[user_key]"
+                      dataType="i4"
+                      name="user_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[author_key]"
+                      dataType="i4"
+                      name="author_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[date_key]"
+                      dataType="i4"
+                      name="date_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[time_key]"
+                      dataType="i2"
+                      name="time_key" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB]"
+                  isErrorOut="true"
+                  name="Output errori origine OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[user_key]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[user_key]"
+                      name="user_key" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[time_key]"
+                      dataType="i2"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[time_key]"
+                      name="time_key" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[post_key]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[post_key]"
+                      name="post_key" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[event_type]"
+                      dataType="wstr"
+                      length="3"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[event_type]"
+                      name="event_type" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Post - Like"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Suddivisione condizionale;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Indirizza righe di dati a output diversi a seconda del contenuto dei dati. Usare le condizioni (espressioni SSIS) per specificare le righe da indirizzare. Ad esempio, separare i record da eliminare da quelli pronti per essere caricati oppure indirizzare unicamente un subset di record."
+              name="Post - Like"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]"
+                  description="Input della trasformazione Suddivisione condizionale"
+                  name="Input suddivisione condizionale">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale].Columns[user_key]"
+                      cachedDataType="i4"
+                      cachedName="user_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale].Columns[time_key]"
+                      cachedDataType="i2"
+                      cachedName="time_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale].Columns[event_type]"
+                      cachedDataType="wstr"
+                      cachedLength="3"
+                      cachedName="event_type"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Post - Like.Outputs[post]"
+                  description="Output 1 della trasformazione Suddivisione condizionale"
+                  errorOrTruncationOperation="Calcolo"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="post"
+                  synchronousInputId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
+                      name="Expression">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]} == "CR" &amp;&amp; #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]} != 0 &amp;&amp; #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]} != -1</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
+                      expressionType="Notify"
+                      name="FriendlyExpression">event_type == "CR" &amp;&amp; user_key != 0 &amp;&amp; time_key != -1</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Post - Like.Outputs[like]"
+                  description="Output 2 della trasformazione Suddivisione condizionale"
+                  errorOrTruncationOperation="Calcolo"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="like"
+                  synchronousInputId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica l'espressione. Questa versione dell'espressione utilizza gli identificatori di derivazione anziché i nomi di colonna."
+                      name="Expression">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]} == "LI" &amp;&amp; #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[user_key]} != 0 &amp;&amp; #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[time_key]} != -1</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifica la versione descrittiva dell'espressione. Questa versione dell'espressione utilizza i nomi di colonna."
+                      expressionType="Notify"
+                      name="FriendlyExpression">event_type == "LI" &amp;&amp; user_key != 0 &amp;&amp; time_key != -1</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica la posizione della condizione nell'elenco delle condizioni valutate dalla trasformazione. L'ordine di valutazione è crescente, dal valore più basso al più alto."
+                      name="EvaluationOrder">1</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Post - Like.Outputs[Output predefinito suddivisione condizionale]"
+                  description="Output predefinito per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  name="Output predefinito suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Post - Like.Outputs[Output errori suddivisione condizionale]"
+                  description="Output degli errori per la trasformazione Suddivisione condizionale"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori suddivisione condizionale"
+                  synchronousInputId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Post - Like.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Post - Like.Outputs[Output errori suddivisione condizionale].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Post - Like.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Post - Like.Outputs[Output errori suddivisione condizionale].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\post giorno notte"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="post giorno notte"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata].Columns[post_key]"
+                      cachedDataType="i4"
+                      cachedName="post_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata].Columns[day_part]"
+                      cachedDataType="wstr"
+                      cachedLength="10"
+                      cachedName="day_part"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_day]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_day]"
+                      name="post_day"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]} == "Day" ? #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]} : NULL(DT_I4)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">day_part == "Day" ? post_key : NULL(DT_I4)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_night]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata].Columns[post_night]"
+                      name="post_night"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca].Columns[day_part]} == "Night" ? #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]} : NULL(DT_I4)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">day_part == "Night" ? post_key : NULL(DT_I4)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Attività Flusso di dati.Paths[like]"
+              endId="Package\Attività Flusso di dati\like giorno notte.Inputs[Input colonna derivata]"
+              name="like"
+              startId="Package\Attività Flusso di dati\Post - Like.Outputs[like]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+              endId="Package\Attività Flusso di dati\Calcola night_day_score_post.Inputs[Input colonna derivata]"
+              name="Output aggregazione 1"
+              startId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Outputs[Output aggregazione 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
+              endId="Package\Attività Flusso di dati\Calcola night_day_score_like.Inputs[Input colonna derivata]"
+              name="Output aggregazione 1"
+              startId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Outputs[Output aggregazione 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
+              endId="Package\Attività Flusso di dati\Conta post giorno e notte per utente.Inputs[Input aggregazione 1]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\post giorno notte.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+              endId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Calcola night_day_score_post.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+              endId="Package\Attività Flusso di dati\Conta like giorno e notte per utente.Inputs[Input aggregazione 1]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\like giorno notte.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+              endId="Package\Attività Flusso di dati\Destinazione file flat 1.Inputs[Input destinazione file flat]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Calcola night_day_score_like.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+              endId="Package\Attività Flusso di dati\Lookup dim_time.Inputs[Input ricerca]"
+              name="Output corrispondenza ricerca"
+              startId="Package\Attività Flusso di dati\Lookup dim_user.Outputs[Output corrispondenza ricerca]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca1]"
+              endId="Package\Attività Flusso di dati\Post - Like.Inputs[Input suddivisione condizionale]"
+              name="Output corrispondenza ricerca"
+              startId="Package\Attività Flusso di dati\Lookup dim_time.Outputs[Output corrispondenza ricerca]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output origine OLE DB]"
+              endId="Package\Attività Flusso di dati\Lookup dim_user.Inputs[Input ricerca]"
+              name="Output origine OLE DB"
+              startId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[post]"
+              endId="Package\Attività Flusso di dati\post giorno notte.Inputs[Input colonna derivata]"
+              name="post"
+              startId="Package\Attività Flusso di dati\Post - Like.Outputs[post]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Questa sezione CDATA contiene le informazioni sul layout del pacchetto e include informazioni quali coordinate (x,y), larghezza e altezza.-->
+<!--Se si modifica manualmente la sezione e si commette un errore, è possibile eliminarla. -->
+<!--Sarà comunque possibile caricare manualmente il pacchetto, ma le informazioni precedenti sul layout verranno perse e gli elementi verranno nuovamente disposti nell'area di progettazione all'interno dell'apposita finestra.-->
+<Objects
+  Version="8">
+  <!--Ogni nodo seguente conterrà proprietà che non influiscono sul comportamento di runtime.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="169.358490566038,41.6603773584906"
+          Id="Package\Attività Flusso di dati"
+          TopLeft="366.999994531274,102.99999846518" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Attività Flusso di dati">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="166.641509433963,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Destinazione file flat"
+          TopLeft="423.999993681908,449.999993294477" />
+        <NodeLayout
+          Size="153.962264150944,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Lookup dim_time"
+          TopLeft="662.99999012053,57.9999991357326" />
+        <NodeLayout
+          Size="232.754716981133,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Conta like giorno e notte per utente"
+          TopLeft="739.999988973141,323.264146517751" />
+        <NodeLayout
+          Size="152.150943396227,41.6603773584906"
+          Id="Package\Attività Flusso di dati\post giorno notte"
+          TopLeft="409.999993890524,179.999997317791" />
+        <NodeLayout
+          Size="236.377358490567,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Conta post giorno e notte per utente"
+          TopLeft="410.999993875623,268.999995991588" />
+        <NodeLayout
+          Size="153.962264150944,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Lookup dim_user"
+          TopLeft="431.999993562698,56.9999991506339" />
+        <NodeLayout
+          Size="148.528301886793,41.6603773584906"
+          Id="Package\Attività Flusso di dati\like giorno notte"
+          TopLeft="733.999989062548,247.26414765024" />
+        <NodeLayout
+          Size="211.018867924529,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Calcola night_day_score_post"
+          TopLeft="409.999993890524,352.99999473989" />
+        <NodeLayout
+          Size="173.886792452831,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Origine fact_event_IS"
+          TopLeft="197.99999704957,54.9999991804362" />
+        <NodeLayout
+          Size="124.981132075472,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Post - Like"
+          TopLeft="674.999989941716,162.999997571111" />
+        <NodeLayout
+          Size="207.396226415095,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Calcola night_day_score_like"
+          TopLeft="748.99998883903,402.26414534056" />
+        <NodeLayout
+          Size="175.698113207548,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Destinazione file flat 1"
+          TopLeft="761.999988645315,491.264144014356" />
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[post]"
+          TopLeft="674.999989941716,183.830186250356">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-112.849052654966,16.9999997466803"
+              Start="0,0"
+              End="-105.349052654966,16.9999997466803">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-52.424526327483,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-52.424526327483,0"
+                    Point2="-56.424526327483,0"
+                    Point3="-56.424526327483,4" />
+                  <mssgle:LineSegment
+                    End="-56.424526327483,12.9999997466803" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-56.424526327483,12.9999997466803"
+                    Point2="-56.424526327483,16.9999997466803"
+                    Point3="-60.424526327483,16.9999997466803" />
+                  <mssgle:LineSegment
+                    End="-105.349052654966,16.9999997466803" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-66.467534139983,-17.033203125,20.086015625,11.033203125"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output origine OLE DB]"
+          TopLeft="371.8867895024,76.8301878447803">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="60.113204060298,0"
+              Start="0,0"
+              End="52.613204060298,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="52.613204060298,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca1]"
+          TopLeft="738.735839087727,99.6603764942232">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,63.3396210768875"
+              Start="0,0"
+              End="0,55.8396210768875">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,55.8396210768875" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-66.78587890625,22.1151230384437,133.5717578125,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+          TopLeft="585.962257713642,78.3301878224285">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="77.0377324068884,0"
+              Start="0,0"
+              End="69.5377324068884,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="69.5377324068884,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-32.0170127028058,5,133.5717578125,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+          TopLeft="851.273573647833,443.92452269905">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,47.3396213153062"
+              Start="0,0"
+              End="0,39.8396213153062">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,39.8396213153062" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+          TopLeft="808.264140005944,288.92452500873">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="48.1132074577631,34.3396215090212"
+              Start="0,0"
+              End="48.1132074577631,26.8396215090212">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.1698107545106" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.1698107545106"
+                    Point2="0,17.1698107545106"
+                    Point3="4,17.1698107545106" />
+                  <mssgle:LineSegment
+                    End="44.1132074577631,17.1698107545106" />
+                  <mssgle:CubicBezierSegment
+                    Point1="44.1132074577631,17.1698107545106"
+                    Point2="48.1132074577631,17.1698107545106"
+                    Point3="48.1132074577631,21.1698107545106" />
+                  <mssgle:LineSegment
+                    End="48.1132074577631,26.8396215090212" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+          TopLeft="515.509427852788,394.660372098381">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-8.18867945389928,55.3396211960967"
+              Start="0,0"
+              End="-8.18867945389928,47.8396211960967">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.6698105980484" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,23.6698105980484"
+                    Point2="0,27.6698105980484"
+                    Point3="-4,27.6698105980484" />
+                  <mssgle:LineSegment
+                    End="-4.18867945389928,27.6698105980484" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-4.18867945389928,27.6698105980484"
+                    Point2="-8.18867945389928,27.6698105980484"
+                    Point3="-8.18867945389928,31.6698105980484" />
+                  <mssgle:LineSegment
+                    End="-8.18867945389928,47.8396211960967" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
+          TopLeft="486.075465588637,221.660374676282">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="43.1132075322687,47.339621315306"
+              Start="0,0"
+              End="43.1132075322687,39.839621315306">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19.669810657653" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,19.669810657653"
+                    Point2="0,23.669810657653"
+                    Point3="4,23.669810657653" />
+                  <mssgle:LineSegment
+                    End="39.1132075322687,23.669810657653" />
+                  <mssgle:CubicBezierSegment
+                    Point1="39.1132075322687,23.669810657653"
+                    Point2="43.1132075322687,23.669810657653"
+                    Point3="43.1132075322687,27.669810657653" />
+                  <mssgle:LineSegment
+                    End="43.1132075322687,39.839621315306" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
+          TopLeft="854.537724755142,364.924523876242">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37.3396214643176"
+              Start="0,0"
+              End="0,29.8396214643176">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.8396214643176" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+          TopLeft="529.188673120906,310.660373350078">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-13.6792452681176,42.339621389812"
+              Start="0,0"
+              End="-13.6792452681176,34.839621389812">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.169810694906" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.169810694906"
+                    Point2="0,21.169810694906"
+                    Point3="-4,21.169810694906" />
+                  <mssgle:LineSegment
+                    End="-9.6792452681176,21.169810694906" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-9.6792452681176,21.169810694906"
+                    Point2="-13.6792452681176,21.169810694906"
+                    Point3="-13.6792452681176,25.169810694906" />
+                  <mssgle:LineSegment
+                    End="-13.6792452681176,34.839621389812" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[like]"
+          TopLeft="737.490555979452,204.660374929601">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="70.7735840264919,42.6037727206383"
+              Start="0,0"
+              End="70.7735840264919,35.1037727206383">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.3018863603192" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.3018863603192"
+                    Point2="0,21.3018863603192"
+                    Point3="4,21.3018863603192" />
+                  <mssgle:LineSegment
+                    End="66.7735840264919,21.3018863603192" />
+                  <mssgle:CubicBezierSegment
+                    Point1="66.7735840264919,21.3018863603192"
+                    Point2="70.7735840264919,21.3018863603192"
+                    Point3="70.7735840264919,25.3018863603192" />
+                  <mssgle:LineSegment
+                    End="70.7735840264919,35.1037727206383" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="27.448588888246,26.3018863603192,15.87640625,9.724609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Lookup dim_user">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[Group_ID_18].[dim_user_IS]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Lookup dim_time">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[Group_ID_18].[dim_time_IS]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Origine fact_event_IS">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

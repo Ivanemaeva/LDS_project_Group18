@@ -1,0 +1,9 @@
+WITH
+  MEMBER [Measures].[Spazio MB]      AS [Measures].[Size Kb] / 1024
+  MEMBER [Measures].[Media annua MB] AS
+         AVG( [Media Year].[Media Year].[Media Year].MEMBERS, [Measures].[Size Kb] ) / 1024
+SELECT
+  { [Measures].[Spazio MB], [Measures].[Media annua MB] }  ON COLUMNS,
+  { [Media Year].[Media Year].[Media Year].MEMBERS,
+    [Media Year].[Media Year].[All] }                       ON ROWS
+FROM [Group_ID_18_cube]

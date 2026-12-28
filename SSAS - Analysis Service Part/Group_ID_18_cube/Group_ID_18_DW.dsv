@@ -1,0 +1,261 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="f2dafd72-d15d-453c-833f-1a79c40ef065" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Group_ID_18_DW</ID>
+  <Name>Group_ID_18_DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Group_ID_18_DB</DataSourceID>
+  <Schema>
+    <xs:schema id="Group_ID_18_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Group_ID_18_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="d45f6196-fc76-4e0c-9913-ebe0e8baeabb">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="Group_ID_18_fact_media_IS" msprop:DbTableName="fact_media_IS" msprop:FriendlyName="fact_media_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="85fa9ffe-8fad-46e9-8a42-bfe4e5ce7000">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="media_key" msprop:FriendlyName="media_key" msprop:DbColumnName="media_key" msprop:design-time-name="39f53ec6-3ea5-4b5b-a0a8-6c53463ae1f2" type="xs:int" />
+                  <xs:element name="truth_id" msprop:FriendlyName="truth_id" msprop:DbColumnName="truth_id" msprop:design-time-name="0c16404d-1685-4705-8def-51e2a14bad41" type="xs:int" />
+                  <xs:element name="post_key" msprop:FriendlyName="post_key" msprop:DbColumnName="post_key" msprop:design-time-name="5ec63f41-2d48-4cdb-8015-de8125da30ab" type="xs:int" />
+                  <xs:element name="media_year" msprop:FriendlyName="media_year" msprop:DbColumnName="media_year" msprop:design-time-name="2d8d10bc-da60-4786-a30d-affc4cf8bb1c" type="xs:short" />
+                  <xs:element name="size_kb" msprop:FriendlyName="size_kb" msprop:DbColumnName="size_kb" msprop:design-time-name="30b6b05e-1c82-460f-a318-7ac7ee01bf1d" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_fact_event_IS" msprop:DbTableName="fact_event_IS" msprop:FriendlyName="fact_event_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="dba43a41-b8a6-4a6b-b592-6df00c2dea4d">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="event_id" msprop:FriendlyName="event_id" msprop:DbColumnName="event_id" msprop:design-time-name="643ca0ae-1944-4849-aa2c-a744862a97fa" type="xs:long" />
+                  <xs:element name="event_type" msprop:FriendlyName="event_type" msprop:DbColumnName="event_type" msprop:design-time-name="df6c03fb-ce54-4c15-9d93-57f4576c6cbc">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="like_count" msprop:FriendlyName="like_count" msprop:DbColumnName="like_count" msprop:design-time-name="55d2314f-9515-4231-a06d-10ab5d241f24" type="xs:int" />
+                  <xs:element name="retruth_count" msprop:FriendlyName="retruth_count" msprop:DbColumnName="retruth_count" msprop:design-time-name="b2a54121-81da-4ab2-b47c-2f2edc56d889" type="xs:int" />
+                  <xs:element name="reply_count" msprop:FriendlyName="reply_count" msprop:DbColumnName="reply_count" msprop:design-time-name="1aae28c0-ba0c-41ee-80d1-3625916fbed2" type="xs:int" />
+                  <xs:element name="creation_count" msprop:FriendlyName="creation_count" msprop:DbColumnName="creation_count" msprop:design-time-name="63a5dab4-6d6f-498c-85aa-cb9749b567aa" type="xs:int" />
+                  <xs:element name="post_key" msprop:FriendlyName="post_key" msprop:DbColumnName="post_key" msprop:design-time-name="73491c37-c2ff-49f3-a217-c8f513eca646" type="xs:int" />
+                  <xs:element name="user_key" msprop:FriendlyName="user_key" msprop:DbColumnName="user_key" msprop:design-time-name="ec9d7772-4aad-4c43-8cb8-2e6fc203cf2c" type="xs:int" />
+                  <xs:element name="author_key" msprop:FriendlyName="author_key" msprop:DbColumnName="author_key" msprop:design-time-name="e9da9747-019e-411e-84a6-b8d18685afbb" type="xs:int" />
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="90923f3a-7e79-4a01-8269-52b5104d6067" type="xs:int" />
+                  <xs:element name="time_key" msprop:FriendlyName="time_key" msprop:DbColumnName="time_key" msprop:design-time-name="cef4b780-7ad4-4ee3-bdc5-eb41341d2a36" type="xs:short" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_dim_user_IS" msprop:DbTableName="dim_user_IS" msprop:FriendlyName="dim_user_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="a4a4d5af-e25c-4165-91a8-4ac3b6a98343">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="user_key" msprop:FriendlyName="user_key" msprop:DbColumnName="user_key" msprop:design-time-name="47c283e7-248f-4831-9778-f2dbc280099e" type="xs:int" />
+                  <xs:element name="username" msprop:FriendlyName="username" msprop:DbColumnName="username" msprop:design-time-name="97131a22-4aff-40d1-878c-2f6ae6d1eb91" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="150" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="follower_count" msprop:FriendlyName="follower_count" msprop:DbColumnName="follower_count" msprop:design-time-name="732f718d-c531-43d1-ad32-ce33a7e61b77" type="xs:int" minOccurs="0" />
+                  <xs:element name="following_count" msprop:FriendlyName="following_count" msprop:DbColumnName="following_count" msprop:design-time-name="0c2bb6b2-2afd-4178-a22b-423f033cf2f8" type="xs:int" minOccurs="0" />
+                  <xs:element name="creation_date" msprop:FriendlyName="creation_date" msprop:DbColumnName="creation_date" msprop:design-time-name="3aff5f0e-41f7-4d89-a730-b1f1ce984d67" type="xs:dateTime" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_dim_time_IS" msprop:DbTableName="dim_time_IS" msprop:FriendlyName="dim_time_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="50d12c5c-9254-487c-87de-4313b4643ca2">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="time_key" msprop:FriendlyName="time_key" msprop:DbColumnName="time_key" msprop:design-time-name="1d5442ba-5769-4487-ac47-cbe3b45b0e5c" type="xs:short" />
+                  <xs:element name="hour_label" msprop:FriendlyName="hour_label" msprop:DbColumnName="hour_label" msprop:design-time-name="17c03ddb-765d-4a3f-b377-33919efc58f9">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="day_part" msprop:FriendlyName="day_part" msprop:DbColumnName="day_part" msprop:design-time-name="4bddd559-5425-4786-9d84-57ce222564ba">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_dim_post_IS" msprop:DbTableName="dim_post_IS" msprop:FriendlyName="dim_post_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="3c3af3a4-04a1-4c31-aae4-766289bd4d28">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="post_key" msprop:FriendlyName="post_key" msprop:DbColumnName="post_key" msprop:design-time-name="c74e2ee9-5757-4c62-9eb1-cc24a101c455" type="xs:int" />
+                  <xs:element name="short_id" msprop:FriendlyName="short_id" msprop:DbColumnName="short_id" msprop:design-time-name="1c8e982d-c570-423d-92ad-72ba7dfb7705" type="xs:int" minOccurs="0" />
+                  <xs:element name="long_id" msprop:FriendlyName="long_id" msprop:DbColumnName="long_id" msprop:design-time-name="dfd4582a-69a7-4a14-ba01-77b6b82d658d" type="xs:long" minOccurs="0" />
+                  <xs:element name="author_key" msprop:FriendlyName="author_key" msprop:DbColumnName="author_key" msprop:design-time-name="f9281ecd-b9cd-4183-a2ba-98d67113cd21" type="xs:int" />
+                  <xs:element name="category" msprop:FriendlyName="category" msprop:DbColumnName="category" msprop:design-time-name="ea806520-a563-471d-9621-b26f7b50908c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="is_retruth" msprop:FriendlyName="is_retruth" msprop:DbColumnName="is_retruth" msprop:design-time-name="0e3fa9ab-d5bf-4b0e-9a0f-c75c9bb0aa67" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="is_reply" msprop:FriendlyName="is_reply" msprop:DbColumnName="is_reply" msprop:design-time-name="d7ad08fc-ef49-450e-b5df-b3ce1953869b" type="xs:unsignedByte" minOccurs="0" />
+                  <xs:element name="original_author_key" msprop:FriendlyName="original_author_key" msprop:DbColumnName="original_author_key" msprop:design-time-name="85a33513-7457-49d4-bf06-c13e36b9e9cb" type="xs:int" minOccurs="0" />
+                  <xs:element name="is_confirmed_trump_repost" msprop:FriendlyName="is_confirmed_trump_repost" msprop:DbColumnName="is_confirmed_trump_repost" msprop:design-time-name="04a45be7-141e-4b60-8d24-ebd173d6aa8c" type="xs:unsignedByte" />
+                  <xs:element name="scraped_year" msprop:FriendlyName="scraped_year" msprop:DbColumnName="scraped_year" msprop:design-time-name="4ee30688-108e-4e1f-92b1-a203c11bc5fc" type="xs:short" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_dim_media_file_IS" msprop:DbTableName="dim_media_file_IS" msprop:FriendlyName="dim_media_file_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="073a0edb-b33a-4c1d-a0b1-ba335ec2ba86">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="media_key" msprop:FriendlyName="media_key" msprop:DbColumnName="media_key" msprop:design-time-name="995ad511-7339-4139-a660-0303fc4ec7b4" type="xs:int" />
+                  <xs:element name="media_type" msprop:FriendlyName="media_type" msprop:DbColumnName="media_type" msprop:design-time-name="c6d6c776-1e0a-4cd3-b4f3-feaaf144cc3e">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="media_url" msprop:FriendlyName="media_url" msprop:DbColumnName="media_url" msprop:design-time-name="26fa0fa3-7151-4907-abbc-8b2c5469f5ce">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="2048" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_18_dim_date_IS" msprop:DbTableName="dim_date_IS" msprop:FriendlyName="dim_date_IS" msprop:TableType="Table" msprop:DbSchemaName="Group_ID_18" msprop:design-time-name="2731fd68-ab4e-496d-b6d8-fba0daf14c23">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="date_key" msprop:FriendlyName="date_key" msprop:DbColumnName="date_key" msprop:design-time-name="e20df5d8-5f0e-4c6b-8db8-8e0a62a16fe7" type="xs:int" />
+                  <xs:element name="full_date" msprop:FriendlyName="full_date" msprop:DbColumnName="full_date" msprop:design-time-name="00de1a9b-2857-4df2-9644-b53e380149f8" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="year" msprop:FriendlyName="year" msprop:DbColumnName="year" msprop:design-time-name="dfa3cabf-b290-47d9-b245-d5d6b9d87157" type="xs:short" />
+                  <xs:element name="quarter" msprop:FriendlyName="quarter" msprop:DbColumnName="quarter" msprop:design-time-name="f975aa69-c113-47bf-85eb-942b6f9f78af" type="xs:unsignedByte" />
+                  <xs:element name="month" msprop:FriendlyName="month" msprop:DbColumnName="month" msprop:design-time-name="4cd226db-1c85-4c70-8e56-46fe2ad3afe4" type="xs:unsignedByte" />
+                  <xs:element name="month_name" msprop:FriendlyName="month_name" msprop:DbColumnName="month_name" msprop:design-time-name="73104c2b-3ecb-4a50-abab-c16420bc6ce6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="day" msprop:FriendlyName="day" msprop:DbColumnName="day" msprop:design-time-name="689b0658-246d-417d-9997-ff474d5b001d" type="xs:unsignedByte" />
+                  <xs:element name="weekday" msprop:FriendlyName="weekday" msprop:DbColumnName="weekday" msprop:design-time-name="5d6a30a2-d243-4171-93bc-bf84bf6920e6" type="xs:unsignedByte" />
+                  <xs:element name="weekday_name" msprop:FriendlyName="weekday_name" msprop:DbColumnName="weekday_name" msprop:design-time-name="49537f58-a3ae-4ab7-9f95-04452a4a403a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="season" msprop:FriendlyName="season" msprop:DbColumnName="season" msprop:design-time-name="fa471778-0976-4434-9e06-eec0b4ea4e39">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="season_year" msprop:FriendlyName="season_year" msprop:DbColumnName="season_year" msprop:design-time-name="24741158-4a1b-4703-8a9a-66d657675989" type="xs:short" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_fact_media_IS" />
+          <xs:field xpath="media_key" />
+          <xs:field xpath="truth_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_fact_event_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="event_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_dim_user_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_dim_user_IS" />
+          <xs:field xpath="user_key" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_dim_time_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_dim_time_IS" />
+          <xs:field xpath="time_key" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_dim_post_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_dim_post_IS" />
+          <xs:field xpath="post_key" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_dim_media_file_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_dim_media_file_IS" />
+          <xs:field xpath="media_key" />
+        </xs:unique>
+        <xs:unique name="Group_ID_18_dim_date_IS_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_18_dim_date_IS" />
+          <xs:field xpath="date_key" />
+        </xs:unique>
+        <xs:keyref name="FK_fact_event_time_IS" refer="Group_ID_18_dim_time_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="time_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_event_author_IS" refer="Group_ID_18_dim_user_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="author_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_event_user_IS" refer="Group_ID_18_dim_user_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="user_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_event_post_IS" refer="Group_ID_18_dim_post_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="post_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_event_date_IS" refer="Group_ID_18_dim_date_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_event_IS" />
+          <xs:field xpath="date_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_media_file_IS" refer="Group_ID_18_dim_media_file_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_media_IS" />
+          <xs:field xpath="media_key" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_media_post_IS" refer="Group_ID_18_dim_post_IS_Constraint1">
+          <xs:selector xpath=".//Group_ID_18_fact_media_IS" />
+          <xs:field xpath="post_key" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Group_ID_18_DW xmlns="" />
+  </Schema>
+</DataSourceView>

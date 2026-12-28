@@ -1,0 +1,21 @@
+﻿# Raw dataset: ~1.1 GB, exceeds GitHub's 100 MB per-file limit and is not ours to redistribute
+Raw files/
+
+# Course material
+lds-notes.pdf
+
+# Visual Studio local state and build output
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.ispac
+
+# Local database credentials
+db_config.ini
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,8 @@
+SELECT
+  NON EMPTY
+    EXCEPT( [Date].[Year].[Year].MEMBERS, { [Date].[Year].&[0] } )
+    * [Date].[Calendar].[Month].MEMBERS                          ON COLUMNS,
+  NON EMPTY { [User].[User Key].[All],
+              [User].[User Key].[User Key].MEMBERS }             ON ROWS
+FROM [Group_ID_18_cube]
+WHERE ( [Measures].[Conteggio di Fact Event IS] )

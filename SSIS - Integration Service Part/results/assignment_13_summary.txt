@@ -1,0 +1,2 @@
+"totale_utenti","tot_possibili_bot","totale_interazioni","totale_interazioni_bot","perc_bot","perc_interazioni_bot"
+"8468","34","31532209","15273019","0.4","48.43"

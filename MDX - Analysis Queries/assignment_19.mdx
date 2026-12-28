@@ -1,0 +1,11 @@
+WITH
+  MEMBER [Measures].[Quota eventi %] AS
+         [Measures].[Conteggio di Fact Event IS]
+         / ( [Measures].[Conteggio di Fact Event IS], [Post].[Category].[All] ),
+         FORMAT_STRING = "Percent"
+SELECT
+  NON EMPTY [Post].[Category].[Category].MEMBERS ON COLUMNS,
+  { [Date].[Calendar].[Year].&[2022], [Date].[Calendar].[Year].&[2023],
+    [Date].[Calendar].[Year].&[2024] }           ON ROWS
+FROM [Group_ID_18_cube]
+WHERE ( [Measures].[Quota eventi %] )

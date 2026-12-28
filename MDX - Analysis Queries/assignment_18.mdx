@@ -1,0 +1,18 @@
+WITH
+  MEMBER [Measures].[Like anno prec] AS
+         ( PARALLELPERIOD( [Date].[Seasons].[Season Year], 1, [Date].[Seasons].CurrentMember ),
+           [Measures].[Like Count] )
+  MEMBER [Measures].[Media anno prec] AS
+         AVG( [Post].[Category].[Category].MEMBERS, [Measures].[Like anno prec] )
+  MEMBER [Measures].[Aumento %] AS
+         ( [Measures].[Like Count] - [Measures].[Media anno prec] ) / [Measures].[Media anno prec],
+         FORMAT_STRING = "Percent"
+SELECT
+  { [Measures].[Like Count], [Measures].[Media anno prec], [Measures].[Aumento %] } ON COLUMNS,
+  FILTER( { [Date].[Season Year].&[2023], [Date].[Season Year].&[2024],
+            [Date].[Season Year].&[2025], [Date].[Season Year].&[2026] }
+          * [Date].[Season].[Season].MEMBERS
+          * [Post].[Category].[Category].MEMBERS,
+          [Measures].[Like Count] > [Measures].[Media anno prec] )               ON ROWS
+FROM [Group_ID_18_cube]
+

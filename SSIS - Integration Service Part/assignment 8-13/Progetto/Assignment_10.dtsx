@@ -1,0 +1,2431 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/3/2026 12:48:48 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-R32MOPC"
+  DTS:CreatorName="DESKTOP-R32MOPC\andre"
+  DTS:DTSID="{FBCA6F37-DA44-4A79-BA74-C363239F49ED}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1040"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="10"
+  DTS:VersionGUID="{468E1870-986E-4B02-B9D4-46F647082696}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{6E0B215C-18B6-45DB-99FA-4E559A55CF31}"
+      DTS:ObjectName="131.114.50.57.Group_ID_18_DB.Group_ID_18">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_18;Initial Catalog=Group_ID_18_DB;Provider=MSOLEDBSQL19.1;Persist Security Info=True;Use Encryption for Data=Optional;Trust Server Certificate=True;Application Name=SSIS-Package1-{6E0B215C-18B6-45DB-99FA-4E559A55CF31}131.114.50.57.Group_ID_18_DB.Group_ID_18;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAANlPKlrozyUayuUQTV4NIiQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC8xWa/pS5O4UQhkdricXBHIJvApCCg7L9uRFSV1iBxuAAAAAAOgAAAAAIAACAAAADaGQ30qq1m8fk7HbCEHbbExKjy7W12XTt6WU+bxkDq4SAAAAD/TuB21QJ3rUIEDtsJ+3IcrIM8l7Jy+iyD10n8+gPqA0AAAADBdRUW6+f07hT9kuJF+IP9ZDG/gCB6ZcAyGxCvY6s56yFDvpo/9c8Emr4hnIOQbpk82YsStV1lTn0v6bYzSpHc</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{C3FBB17A-00FF-4779-B022-53E442947132}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Documenti\Python\lab DS\Progetto LAB DS\Progetto\assignment 8-13\assignment_10.txt">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="category"
+              DTS:DTSID="{A7ED1ACB-A383-4A4F-B9A9-E6D269571508}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_like_category"
+              DTS:DTSID="{176CF056-5992-487B-AE6E-CD856DD3ED94}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_post_category"
+              DTS:DTSID="{89EA8739-C108-4D7A-8462-1BD53B6C4543}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="131"
+              DTS:DataPrecision="38"
+              DTS:DataScale="17"
+              DTS:TextQualified="True"
+              DTS:ObjectName="avg_like_category"
+              DTS:DTSID="{3B4A0CEB-BE07-4956-83B2-229F658A808E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_post"
+              DTS:DTSID="{2BB927B2-B763-4CA9-A10C-E7BC844CA054}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tot_like"
+              DTS:DTSID="{31CC9C90-7DAA-452A-AF3E-E39A242E4FCE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="k"
+              DTS:DTSID="{83EE5D0E-1F8E-4566-9CA4-A94ED4D7CBDE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="131"
+              DTS:DataPrecision="38"
+              DTS:DataScale="6"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ratio"
+              DTS:DTSID="{DB923B81-5D8B-4931-A9A2-39C805A4EBB0}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Attività Flusso di dati"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Attività Flusso di dati"
+      DTS:DTSID="{259E7ED1-AAC8-4BC1-BABF-64CE6587E119}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Attività Flusso di dati"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="Calcola ratio con le altre categorie"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata].Columns[tot_like_category]"
+                      cachedDataType="i8"
+                      cachedName="tot_like_category"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata].Columns[tot_post_category]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_category"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata].Columns[avg_like_category]"
+                      cachedDataType="numeric"
+                      cachedName="avg_like_category"
+                      cachedPrecision="38"
+                      cachedScale="17"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[avg_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata].Columns[tot_post]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata].Columns[tot_like]"
+                      cachedDataType="i8"
+                      cachedName="tot_like"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output colonna derivata].Columns[ratio]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output colonna derivata].Columns[ratio]"
+                      name="ratio"
+                      precision="38"
+                      scale="6"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">(DT_DECIMAL,8)#{Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[avg_like_category]} / ((DT_DECIMAL,8)(#{Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like]} - #{Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like_category]}) / ((DT_I8)#{Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post]} - (DT_I8)#{Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post_category]}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DECIMAL,8)avg_like_category / ((DT_DECIMAL,8)(tot_like - tot_like_category) / ((DT_I8)tot_post - (DT_I8)tot_post_category))</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Chiave k per il join"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="Chiave k per il join"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Chiave k per il join.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Chiave k per il join.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata].Columns[k]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata].Columns[k]"
+                      name="k"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">1</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">1</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Chiave k per il join.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Destinazione file flat"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Destinazione file flat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Destinazione file flat"
+              localeId="1033"
+              name="Destinazione file flat"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifica se i dati verranno sovrascritti o accodati nel file di destinazione."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il testo da scrivere nel file di destinazione prima della scrittura dei dati."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="Quando il qualificatore di testo è abilitato, specifica se il qualificatore di testo nei dati scritti nel file di destinazione verrà o meno preceduto da un carattere di escape."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Destinazione file flat.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat]"
+                  hasSideEffects="true"
+                  name="Input destinazione file flat">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[category]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="category"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[category]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[tot_like_category]"
+                      cachedDataType="i8"
+                      cachedName="tot_like_category"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_like_category]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[tot_post_category]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_category"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post_category]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[avg_like_category]"
+                      cachedDataType="numeric"
+                      cachedName="avg_like_category"
+                      cachedPrecision="38"
+                      cachedScale="17"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[avg_like_category]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[avg_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[tot_post]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[tot_like]"
+                      cachedDataType="i8"
+                      cachedName="tot_like"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_like]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[k]"
+                      cachedDataType="i4"
+                      cachedName="k"
+                      cachedSortKeyPosition="1"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[k]"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[k]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].Columns[ratio]"
+                      cachedDataType="numeric"
+                      cachedName="ratio"
+                      cachedPrecision="38"
+                      cachedScale="6"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[ratio]"
+                      lineageId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output colonna derivata].Columns[ratio]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[category]"
+                      dataType="wstr"
+                      length="50"
+                      name="category" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_like_category]"
+                      dataType="i8"
+                      name="tot_like_category" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post_category]"
+                      dataType="i8"
+                      name="tot_post_category" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[avg_like_category]"
+                      dataType="numeric"
+                      name="avg_like_category"
+                      precision="38"
+                      scale="17" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_post]"
+                      dataType="i8"
+                      name="tot_post" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[tot_like]"
+                      dataType="i8"
+                      name="tot_like" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[k]"
+                      dataType="i4"
+                      name="k" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat].ExternalColumns[ratio]"
+                      dataType="numeric"
+                      name="ratio"
+                      precision="38"
+                      scale="6" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Lookup dim_post"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Ricerca;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;6"
+              description="Crea un join delle colonne aggiuntive al flusso di dati cercando valori in una tabella. Ad esempio, creare un join della colonna 'employee id' alla tabella dei dipendenti per ottenere data di assunzione e nome del dipendente. Questa trasformazione è consigliata quando la memoria disponibile è sufficiente per la tabella di ricerca."
+              name="Lookup dim_post"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifica l'istruzione SQL che genera la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [Group_ID_18].[dim_post_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica un'istruzione SQL che utilizza parametri per generare la tabella di ricerca."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [Group_ID_18].[dim_post_IS]) [refTable]
+where [refTable].[post_key] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di connessione utilizzata per accedere al set di dati di riferimento."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di cache della tabella di ricerca."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il modo in cui la trasformazione Ricerca gestisce le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale della cache allocata per le righe senza voci corrispondenti nel set di dati di riferimento."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 32 bit."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Utilizzo massimo della memoria per la cache dei riferimenti in una piattaforma a 64 bit."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indica se fare riferimento ai metadati in un formato XML."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="post_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="source" dataType="DT_WSTR" length="10" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="short_id" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="long_id" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="author_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="category_key" dataType="DT_UI1" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="rule_matched" dataType="DT_WSTR" length="30" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="is_retruth" dataType="DT_UI1" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="is_reply" dataType="DT_UI1" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="original_post_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="original_author_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="is_confirmed_trump_repost" dataType="DT_UI1" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="date_key" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="time_key_utc" dataType="DT_I2" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="post_time_utc" dataType="DT_DBTIMESTAMP2" length="0" precision="0" scale="6" codePage="0"/&gt;&lt;referenceColumn name="scraped_year" dataType="DT_I2" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="link_status" dataType="DT_WSTR" length="40" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="like_count_snapshot" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="retruth_count_snapshot" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="reply_count_snapshot" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="author_username" dataType="DT_WSTR" length="150" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="category" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifica l'elenco di identificatori di derivazione corrispondenti ai parametri utilizzati dall'istruzione SQL nella proprietà SQLCommand. Le voci nell'elenco sono separate da punti e virgola."
+                  name="ParameterMap">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determina se le chiavi duplicate nei dati di riferimento devono essere considerate come errori in caso di utilizzo della modalità di Full cache."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Lookup dim_post.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  description="Gestione connessione utilizzata per accedere ai dati di ricerca."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca]"
+                  name="Input ricerca">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca].Columns[post_key]"
+                      cachedDataType="i4"
+                      cachedName="post_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento a cui viene unita in join una colonna."
+                          name="JoinToReferenceColumn">post_key</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca]"
+                  errorOrTruncationOperation="Ricerca"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Output corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca].Columns[category]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Copia colonna"
+                      length="50"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca].Columns[category]"
+                      name="category"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifica la colonna nella tabella di riferimento da cui viene copiata una colonna."
+                          name="CopyFromReferenceColumn">category</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output nessuna corrispondenza ricerca]"
+                  description="Output ricerca che gestisce le righe senza voci corrispondenti nel set di dati di riferimento. Usare questo output quando la proprietà NoMatchBehavior è impostata su &quot;Invia le righe senza voci corrispondenti all'output nessuna corrispondenza&quot;."
+                  exclusionGroup="1"
+                  name="Output nessuna corrispondenza ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output errori ricerca]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori ricerca"
+                  synchronousInputId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output errori ricerca].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output errori ricerca].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Media like categoria"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="Media like categoria"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata].Columns[tot_like_category]"
+                      cachedDataType="i8"
+                      cachedName="tot_like_category"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata].Columns[tot_post_category]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_category"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[avg_like_category]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[avg_like_category]"
+                      name="avg_like_category"
+                      precision="38"
+                      scale="17"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">(DT_DECIMAL,8)#{Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]} / (DT_I8)#{Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DECIMAL,8)tot_like_category / (DT_I8)tot_post_category</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[k]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[k]"
+                      name="k"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">1</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">1</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Multicast"
+              componentClassID="Microsoft.Multicast"
+              contactInfo="Multicast;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Distribuisce ogni riga di input a ogni riga di uno o più output. Ad esempio, creare un nuovo ramo del flusso di dati per creare una copia dei dati in modo che sia possibile mascherare alcuni valori prima di condividerli con partner esterni."
+              name="Multicast">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]"
+                  name="Multicast Input 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Multicast.Outputs[Multicast Output 1]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 1"
+                  synchronousInputId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Multicast.Outputs[Output multicast 1]"
+                  deleteOutputOnPathDetached="true"
+                  name="Output multicast 1"
+                  synchronousInputId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Multicast.Outputs[Output multicast 2]"
+                  dangling="true"
+                  deleteOutputOnPathDetached="true"
+                  name="Output multicast 2"
+                  synchronousInputId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Ordina per k"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Ordinamento;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Ordina i dati di input in ordine crescente o decrescente quando non possono essere ordinati come la relativa origine. Ad esempio, ordinare i dati delle vendite per 'customer id' prima che vengano scritti in un file flat e recapitati a un altro reparto. Nota: questa trasformazione non è consigliata per i flussi di dati di grandi dimensioni."
+              name="Ordina per k"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica se la trasformazione Ordinamento rimuove le righe con valori di ordinamento duplicati."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero massimo di thread da utilizzare per l'ordinamento."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento]"
+                  name="Input ordinamento">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento].Columns[category]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="category"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento].Columns[tot_like_category]"
+                      cachedDataType="i8"
+                      cachedName="tot_like_category"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento].Columns[tot_post_category]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_category"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento].Columns[avg_like_category]"
+                      cachedDataType="numeric"
+                      cachedName="avg_like_category"
+                      cachedPrecision="38"
+                      cachedScale="17"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[avg_like_category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento].Columns[k]"
+                      cachedDataType="i4"
+                      cachedName="k"
+                      lineageId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[k]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento]"
+                  isSorted="true"
+                  name="Output ordinamento">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[category]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[category]"
+                      name="category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_like_category]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_like_category]"
+                      name="tot_like_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_post_category]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_post_category]"
+                      name="tot_post_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[avg_like_category]"
+                      dataType="numeric"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[avg_like_category]"
+                      name="avg_like_category"
+                      precision="38"
+                      scale="17">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[avg_like_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[k]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[k]"
+                      name="k"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata].Columns[k]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Ordina per k 2"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Ordinamento;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Ordina i dati di input in ordine crescente o decrescente quando non possono essere ordinati come la relativa origine. Ad esempio, ordinare i dati delle vendite per 'customer id' prima che vengano scritti in un file flat e recapitati a un altro reparto. Nota: questa trasformazione non è consigliata per i flussi di dati di grandi dimensioni."
+              name="Ordina per k 2"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica se la trasformazione Ordinamento rimuove le righe con valori di ordinamento duplicati."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero massimo di thread da utilizzare per l'ordinamento."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Ordina per k 2.Inputs[Input ordinamento]"
+                  name="Input ordinamento">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Inputs[Input ordinamento].Columns[tot_post]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post"
+                      lineageId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_post]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Inputs[Input ordinamento].Columns[tot_like]"
+                      cachedDataType="i8"
+                      cachedName="tot_like"
+                      lineageId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_like]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Inputs[Input ordinamento].Columns[k]"
+                      cachedDataType="i4"
+                      cachedName="k"
+                      lineageId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata].Columns[k]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni di confronto per i dati di tipo carattere."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di ordinamento della colonna."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento]"
+                  isSorted="true"
+                  name="Output ordinamento">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_post]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_post]"
+                      name="tot_post">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_post]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_like]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_like]"
+                      name="tot_like">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_like]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[k]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[k]"
+                      name="k"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'identificatore di derivazione della colonna di input associata a questa colonna di output."
+                          name="SortColumnId">#{Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata].Columns[k]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Origine fact_event_IS"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Origine OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;7"
+              description="Origine OLE DB"
+              name="Origine fact_event_IS"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Numero di secondi prima del timeout di un comando. Il valore 0 indica nessun timeout."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica il nome dell'oggetto di database utilizzato per aprire un set di righe."
+                  name="OpenRowset">[Group_ID_18].[fact_event_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifica la variabile contenente il nome dell'oggetto di database utilizzato per aprire un set di righe."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL da eseguire."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="Variabile che contiene il comando SQL da eseguire."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la tabella codici della colonna da utilizzare quando l'origine dati non rende disponibili informazioni sulla tabella codici."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forza l'utilizzo del valore della proprietà DefaultCodePage per la descrizione di dati di tipo carattere."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la modalità utilizzata per accedere al database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="Mapping tra i parametri nel comando SQL e le variabili."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_18_DB.Group_ID_18]"
+                  description="Connessione di run-time OLE DB utilizzata per accedere al database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB]"
+                  name="Output origine OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_type]"
+                      length="3"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[event_type]"
+                      name="event_type"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[like_count]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]"
+                      name="like_count"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[post_key]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]"
+                      name="post_key"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[creation_count]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversione"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[creation_count]"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[creation_count]"
+                      name="creation_count"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_id]"
+                      dataType="i8"
+                      name="event_id" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[event_type]"
+                      dataType="wstr"
+                      length="3"
+                      name="event_type" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[like_count]"
+                      dataType="i4"
+                      name="like_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[retruth_count]"
+                      dataType="i4"
+                      name="retruth_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[reply_count]"
+                      dataType="i4"
+                      name="reply_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[creation_count]"
+                      dataType="i4"
+                      name="creation_count" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[post_key]"
+                      dataType="i4"
+                      name="post_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[user_key]"
+                      dataType="i4"
+                      name="user_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[date_key]"
+                      dataType="i4"
+                      name="date_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[author_key]"
+                      dataType="i4"
+                      name="author_key" />
+                    <externalMetadataColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].ExternalColumns[time_key]"
+                      dataType="i2"
+                      name="time_key" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB]"
+                  isErrorOut="true"
+                  name="Output errori origine OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[event_type]"
+                      dataType="wstr"
+                      length="3"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[event_type]"
+                      name="event_type" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[like_count]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[like_count]"
+                      name="like_count" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[post_key]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[post_key]"
+                      name="post_key" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[creation_count]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output errori origine OLE DB].Columns[creation_count]"
+                      name="creation_count" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\post_creato"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonna derivata;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;0"
+              description="Crea nuovi valori di colonna applicando espressioni alle colonne di input della trasformazione. Creare nuove colonne oppure sovrascrivere quelle esistenti. Ad esempio, concatenare i valori delle colonne 'first name' e 'last name' per creare una colonna 'full name'."
+              name="post_creato"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata]"
+                  description="Input della trasformazione Colonna derivata"
+                  name="Input colonna derivata">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata].Columns[post_key]"
+                      cachedDataType="i4"
+                      cachedName="post_key"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata].Columns[creation_count]"
+                      cachedDataType="i4"
+                      cachedName="creation_count"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[creation_count]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata]"
+                  description="Output predefinito della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  name="Output colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Calcolo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]"
+                      name="post_creato"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione colonna derivata"
+                          name="Expression">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[creation_count]} == 1 ? #{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[post_key]} : NULL(DT_I4)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Espressione descrittiva colonna derivata"
+                          expressionType="Notify"
+                          name="FriendlyExpression">creation_count == 1 ? post_key : NULL(DT_I4)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Attività Flusso di dati\post_creato.Outputs[Output errori colonna derivata]"
+                  description="Output degli errori della trasformazione Colonna derivata"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Output errori colonna derivata"
+                  synchronousInputId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post_creato.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\post_creato.Outputs[Output errori colonna derivata].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\post_creato.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\post_creato.Outputs[Output errori colonna derivata].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Somma per categoria"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregazione;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;3"
+              description="Aggrega i dati con funzioni quali Media, Somma, Conta numeri, Max e Min. Ad esempio, raggruppare i dati per calcolare la somma delle vendite per prodotto o la media giornaliera delle visite."
+              name="Somma per categoria"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale di estensione della memoria consentita durante l'aggregazione. I valori validi sono compresi tra 1 e 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Somma per categoria.Inputs[Input aggregazione 1]"
+                  name="Input aggregazione 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Inputs[Input aggregazione 1].Columns[category]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="category"
+                      lineageId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca].Columns[category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Inputs[Input aggregazione 1].Columns[like_count]"
+                      cachedDataType="i4"
+                      cachedName="like_count"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Inputs[Input aggregazione 1].Columns[post_creato]"
+                      cachedDataType="i4"
+                      cachedName="post_creato"
+                      lineageId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1]"
+                  name="Output aggregazione 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[category]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[category]"
+                      name="category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca].Columns[category]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_like_category]"
+                      name="tot_like_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1].Columns[tot_post_category]"
+                      name="tot_post_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">3</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                          name="CountDistinctScale">0</property>
+                        <property
+                          dataType="System.UInt32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                          name="CountDistinctKeys">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Somma totale"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregazione;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;3"
+              description="Aggrega i dati con funzioni quali Media, Somma, Conta numeri, Max e Min. Ad esempio, raggruppare i dati per calcolare la somma delle vendite per prodotto o la media giornaliera delle visite."
+              name="Somma totale"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifica la percentuale di estensione della memoria consentita durante l'aggregazione. I valori validi sono compresi tra 1 e 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Somma totale.Inputs[Input aggregazione 1]"
+                  name="Input aggregazione 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Somma totale.Inputs[Input aggregazione 1].Columns[like_count]"
+                      cachedDataType="i4"
+                      cachedName="like_count"
+                      lineageId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Somma totale.Inputs[Input aggregazione 1].Columns[post_creato]"
+                      cachedDataType="i4"
+                      cachedName="post_creato"
+                      lineageId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1]"
+                  name="Output aggregazione 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifica il numero approssimativo di chiavi Group By generate dall'aggregazione. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica più di 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore KeyScale."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifica il numero esatto di chiavi Group By generate dall'aggregazione. Se si specifica un valore KeyScale, il valore di Keys ha la precedenza."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_post]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_post]"
+                      name="tot_post">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata].Columns[post_creato]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">3</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Basso indica 500.000 valori di chiave, Medio indica 5 milioni di valori di chiave e Alto indica 25 milioni di valori di chiave. Non specificato indica che non viene utilizzato alcun valore CountDistinctScale."
+                          name="CountDistinctScale">0</property>
+                        <property
+                          dataType="System.UInt32"
+                          description="Specifica il numero approssimativo di valori Distinct in una colonna a cui viene applicata la funzione di aggregazione Count Distinct. Se si specifica un valore CountDistinctScale, il valore in CountDistinctKeys ha la precedenza."
+                          name="CountDistinctKeys">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_like]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1].Columns[tot_like]"
+                      name="tot_like">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifica l'ID della colonna di input utilizzata nell'aggregazione."
+                          name="AggregationColumnId">#{Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB].Columns[like_count]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica il tipo di aggregazione."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indica se la colonna richieste interventi di gestione speciali perché contiene dati di dimensioni eccessive o richiede una precisione maggiore rispetto al tipo di dati float."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifica le opzioni per il confronto di stringhe."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Attività Flusso di dati\Unisci categoria e totale"
+              componentClassID="Microsoft.MergeJoin"
+              contactInfo="Merge join;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tutti i diritti sono riservati; http://www.microsoft.com/sql/support;1"
+              description="Combina due flussi di dati ordinati in uno solo tramite join di tipo FULL, LEFT o INNER. Questa trasformazione è consigliata quando i flussi di dati possono essere ordinati alle relative origini."
+              name="Unisci categoria e totale"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il tipo di join da eseguire."
+                  name="JoinType"
+                  typeConverter="JoinType">2</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifica il numero di colonne nella chiave di ordinamento."
+                  name="NumKeyColumns">1</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica se i valori Null vengono considerati come valori uguali."
+                  name="TreatNullsAsEqual">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Indica il numero massimo di buffer richiesti per input prima dell'attivazione del blocco."
+                  name="MaxBuffersPerInput">5</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro]"
+                  hasSideEffects="true"
+                  name="Input merge join sinistro">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[k]"
+                      cachedDataType="i4"
+                      cachedName="k"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[k]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[category]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="category"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[tot_like_category]"
+                      cachedDataType="i8"
+                      cachedName="tot_like_category"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_like_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[tot_post_category]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post_category"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[tot_post_category]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[avg_like_category]"
+                      cachedDataType="numeric"
+                      cachedName="avg_like_category"
+                      cachedPrecision="38"
+                      cachedScale="17"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento].Columns[avg_like_category]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro]"
+                  hasSideEffects="true"
+                  name="Input merge join destro">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro].Columns[k]"
+                      cachedDataType="i4"
+                      cachedName="k"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[k]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro].Columns[tot_post]"
+                      cachedDataType="ui4"
+                      cachedName="tot_post"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_post]" />
+                    <inputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro].Columns[tot_like]"
+                      cachedDataType="i8"
+                      cachedName="tot_like"
+                      lineageId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento].Columns[tot_like]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join]"
+                  isSorted="true"
+                  name="Output merge join">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[category]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[category]"
+                      name="category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like_category]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like_category]"
+                      name="tot_like_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[tot_like_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post_category]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post_category]"
+                      name="tot_post_category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[tot_post_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[avg_like_category]"
+                      dataType="numeric"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[avg_like_category]"
+                      name="avg_like_category"
+                      precision="38"
+                      scale="17">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[avg_like_category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post]"
+                      dataType="ui4"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_post]"
+                      name="tot_post">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro].Columns[tot_post]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like]"
+                      dataType="i8"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[tot_like]"
+                      name="tot_like">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro].Columns[tot_like]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[k]"
+                      dataType="i4"
+                      lineageId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join].Columns[k]"
+                      name="k"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Colonna di input associata a questa colonna di output"
+                          name="InputColumnID">#{Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro].Columns[k]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Multicast Output 1]"
+              endId="Package\Attività Flusso di dati\Somma per categoria.Inputs[Input aggregazione 1]"
+              name="Multicast Output 1"
+              startId="Package\Attività Flusso di dati\Multicast.Outputs[Multicast Output 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+              endId="Package\Attività Flusso di dati\Media like categoria.Inputs[Input colonna derivata]"
+              name="Output aggregazione 1"
+              startId="Package\Attività Flusso di dati\Somma per categoria.Outputs[Output aggregazione 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
+              endId="Package\Attività Flusso di dati\Chiave k per il join.Inputs[Input colonna derivata]"
+              name="Output aggregazione 1"
+              startId="Package\Attività Flusso di dati\Somma totale.Outputs[Output aggregazione 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
+              endId="Package\Attività Flusso di dati\Ordina per k.Inputs[Input ordinamento]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Media like categoria.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+              endId="Package\Attività Flusso di dati\Ordina per k 2.Inputs[Input ordinamento]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Chiave k per il join.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+              endId="Package\Attività Flusso di dati\Destinazione file flat.Inputs[Input destinazione file flat]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+              endId="Package\Attività Flusso di dati\Multicast.Inputs[Multicast Input 1]"
+              name="Output colonna derivata"
+              startId="Package\Attività Flusso di dati\post_creato.Outputs[Output colonna derivata]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+              endId="Package\Attività Flusso di dati\post_creato.Inputs[Input colonna derivata]"
+              name="Output corrispondenza ricerca"
+              startId="Package\Attività Flusso di dati\Lookup dim_post.Outputs[Output corrispondenza ricerca]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output merge join]"
+              endId="Package\Attività Flusso di dati\Calcola ratio con le altre categorie.Inputs[Input colonna derivata]"
+              name="Output merge join"
+              startId="Package\Attività Flusso di dati\Unisci categoria e totale.Outputs[Output merge join]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output multicast 1]"
+              endId="Package\Attività Flusso di dati\Somma totale.Inputs[Input aggregazione 1]"
+              name="Output multicast 1"
+              startId="Package\Attività Flusso di dati\Multicast.Outputs[Output multicast 1]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output ordinamento]"
+              endId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join sinistro]"
+              name="Output ordinamento"
+              startId="Package\Attività Flusso di dati\Ordina per k.Outputs[Output ordinamento]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output ordinamento1]"
+              endId="Package\Attività Flusso di dati\Unisci categoria e totale.Inputs[Input merge join destro]"
+              name="Output ordinamento"
+              startId="Package\Attività Flusso di dati\Ordina per k 2.Outputs[Output ordinamento]" />
+            <path
+              refId="Package\Attività Flusso di dati.Paths[Output origine OLE DB]"
+              endId="Package\Attività Flusso di dati\Lookup dim_post.Inputs[Input ricerca]"
+              name="Output origine OLE DB"
+              startId="Package\Attività Flusso di dati\Origine fact_event_IS.Outputs[Output origine OLE DB]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Questa sezione CDATA contiene le informazioni sul layout del pacchetto e include informazioni quali coordinate (x,y), larghezza e altezza.-->
+<!--Se si modifica manualmente la sezione e si commette un errore, è possibile eliminarla. -->
+<!--Sarà comunque possibile caricare manualmente il pacchetto, ma le informazioni precedenti sul layout verranno perse e gli elementi verranno nuovamente disposti nell'area di progettazione all'interno dell'apposita finestra.-->
+<Objects
+  Version="8">
+  <!--Ogni nodo seguente conterrà proprietà che non influiscono sul comportamento di runtime.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="169.358490566038,41.6603773584906"
+          Id="Package\Attività Flusso di dati"
+          TopLeft="440.999993428588,123.999998152256" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Attività Flusso di dati">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="166.641509433963,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Media like categoria"
+          TopLeft="217.272724035111,306.547165464246" />
+        <NodeLayout
+          Size="173.886792452831,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Origine fact_event_IS"
+          TopLeft="145.545452376658,15.3653516213746" />
+        <NodeLayout
+          Size="172.981132075472,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Somma per categoria"
+          TopLeft="224.181814841249,229.910802969853" />
+        <NodeLayout
+          Size="166.641509433963,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Destinazione file flat"
+          TopLeft="397.272721352902,615.437384667978" />
+        <NodeLayout
+          Size="139.471698113208,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Somma totale"
+          TopLeft="565.090900670399,231.092621134061" />
+        <NodeLayout
+          Size="132.22641509434,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Ordina per k"
+          TopLeft="221.818178512833,387.547164257252" />
+        <NodeLayout
+          Size="159.396226415095,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Chiave k per il join"
+          TopLeft="555.454537177628,310.274438135978" />
+        <NodeLayout
+          Size="117.735849056604,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Multicast"
+          TopLeft="413.636357472702,179.108059338293" />
+        <NodeLayout
+          Size="140.377358490567,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Ordina per k 2"
+          TopLeft="559.99999165535,383.00170977953" />
+        <NodeLayout
+          Size="153.962264150944,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Lookup dim_post"
+          TopLeft="421.99999371171,17.6380788602356" />
+        <NodeLayout
+          Size="183.849056603774,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Unisci categoria e totale"
+          TopLeft="396.363630457358,458.456254109715" />
+        <NodeLayout
+          Size="228.22641509434,41.6603773584906"
+          Id="Package\Attività Flusso di dati\Calcola ratio con le altre categorie"
+          TopLeft="394.545448666269,529.365343962179" />
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata]"
+          TopLeft="300.593478752092,348.207542822737">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-12.6620926920893,39.3396214345155"
+              Start="0,0"
+              End="-12.6620926920893,31.8396214345155">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.6698107172577" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.6698107172577"
+                    Point2="0,19.6698107172577"
+                    Point3="-4,19.6698107172577" />
+                  <mssgle:LineSegment
+                    End="-8.66209269208929,19.6698107172577" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-8.66209269208929,19.6698107172577"
+                    Point2="-12.6620926920893,19.6698107172577"
+                    Point3="-12.6620926920893,23.6698107172577" />
+                  <mssgle:LineSegment
+                    End="-12.6620926920893,31.8396214345155" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 11]"
+          TopLeft="634.989700056089,272.752998492551">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37.5214396434266"
+              Start="0,0"
+              End="0,30.0214396434266">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,30.0214396434266" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output aggregazione 1]"
+          TopLeft="310.672380878985,271.571180328343">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.0789021268928,34.9759851359025"
+              Start="0,0"
+              End="-10.0789021268928,27.4759851359025">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.4879925679513" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.4879925679513"
+                    Point2="0,17.4879925679513"
+                    Point3="-4,17.4879925679513" />
+                  <mssgle:LineSegment
+                    End="-6.07890212689279,17.4879925679513" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.07890212689279,17.4879925679513"
+                    Point2="-10.0789021268928,17.4879925679513"
+                    Point3="-10.0789021268928,21.4879925679513" />
+                  <mssgle:LineSegment
+                    End="-10.0789021268928,27.4759851359025" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Multicast Output 1]"
+          TopLeft="413.636357472702,199.938248017538">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-102.963976593717,29.972554952315"
+              Start="0,0"
+              End="-102.963976593717,22.472554952315">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-98.9639765937171,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-98.9639765937171,0"
+                    Point2="-102.963976593717,0"
+                    Point3="-102.963976593717,4" />
+                  <mssgle:LineSegment
+                    End="-102.963976593717,22.472554952315" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output origine OLE DB]"
+          TopLeft="319.432244829488,37.3319039200504">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="102.567748882222,0"
+              Start="0,0"
+              End="95.067748882222,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="95.067748882222,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output ordinamento1]"
+          TopLeft="630.188670900633,424.662087138021">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-112.592336040759,33.7941669716944"
+              Start="0,0"
+              End="-112.592336040759,26.2941669716944">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.1015604939885" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.1015604939885"
+                    Point2="0,20.1015604939885"
+                    Point3="-4,20.1015604939885" />
+                  <mssgle:LineSegment
+                    End="-108.592336040759,20.1015604939885" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-108.592336040759,20.1015604939885"
+                    Point2="-112.592336040759,20.1015604939885"
+                    Point3="-112.592336040759,24.1015604939885" />
+                  <mssgle:LineSegment
+                    End="-112.592336040759,26.2941669716944" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output ordinamento]"
+          TopLeft="287.931386060003,429.207541615743">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="171.048596598613,29.2487124939724"
+              Start="0,0"
+              End="171.048596598613,21.7487124939724">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.397817915184" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.397817915184"
+                    Point2="0,17.397817915184"
+                    Point3="4,17.397817915184" />
+                  <mssgle:LineSegment
+                    End="167.048596598613,17.397817915184" />
+                  <mssgle:CubicBezierSegment
+                    Point1="167.048596598613,17.397817915184"
+                    Point2="171.048596598613,17.397817915184"
+                    Point3="171.048596598613,21.397817915184" />
+                  <mssgle:LineSegment
+                    End="171.048596598613,21.7487124939724" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output multicast 1]"
+          TopLeft="531.372206529306,199.938248017538">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="33.7186941410936,51.9845617957677"
+              Start="0,0"
+              End="26.2186941410936,51.9845617957677">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="12.8593470705468,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="12.8593470705468,0"
+                    Point2="16.8593470705468,0"
+                    Point3="16.8593470705468,4" />
+                  <mssgle:LineSegment
+                    End="16.8593470705468,47.9845617957677" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.8593470705468,47.9845617957677"
+                    Point2="16.8593470705468,51.9845617957677"
+                    Point3="20.8593470705468,51.9845617957677" />
+                  <mssgle:LineSegment
+                    End="26.2186941410936,51.9845617957677" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output merge join]"
+          TopLeft="488.288158759245,500.116631468206">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="20.370497454194,29.2487124939735"
+              Start="0,0"
+              End="20.370497454194,21.7487124939735">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10.6243562469867" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10.6243562469867"
+                    Point2="0,14.6243562469867"
+                    Point3="4,14.6243562469867" />
+                  <mssgle:LineSegment
+                    End="16.370497454194,14.6243562469867" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.370497454194,14.6243562469867"
+                    Point2="20.370497454194,14.6243562469867"
+                    Point3="20.370497454194,18.6243562469867" />
+                  <mssgle:LineSegment
+                    End="20.370497454194,21.7487124939735" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata2]"
+          TopLeft="508.658656213439,571.02572132067">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-28.0651801435557,44.4116633473084"
+              Start="0,0"
+              End="-28.0651801435557,36.9116633473084">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.2058316736542" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.2058316736542"
+                    Point2="0,22.2058316736542"
+                    Point3="-4,22.2058316736542" />
+                  <mssgle:LineSegment
+                    End="-24.0651801435557,22.2058316736542" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-24.0651801435557,22.2058316736542"
+                    Point2="-28.0651801435557,22.2058316736542"
+                    Point3="-28.0651801435557,26.2058316736542" />
+                  <mssgle:LineSegment
+                    End="-28.0651801435557,36.9116633473084" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata1]"
+          TopLeft="632.670660642904,351.934815494469">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,31.0668942850614"
+              Start="0,0"
+              End="0,23.5668942850614">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.5668942850614" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="129.509433962265,41.6603773584906"
+          Id="Package\Attività Flusso di dati\post_creato"
+          TopLeft="396.363630457358,101.183532160766" />
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output corrispondenza ricerca]"
+          TopLeft="498.981125787182,59.2984562187262">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-37.8627783486917,41.8850759420397"
+              Start="0,0"
+              End="-37.8627783486917,34.3850759420397">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.9425379710199" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.9425379710199"
+                    Point2="0,20.9425379710199"
+                    Point3="-4,20.9425379710199" />
+                  <mssgle:LineSegment
+                    End="-33.8627783486917,20.9425379710199" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-33.8627783486917,20.9425379710199"
+                    Point2="-37.8627783486917,20.9425379710199"
+                    Point3="-37.8627783486917,24.9425379710199" />
+                  <mssgle:LineSegment
+                    End="-37.8627783486917,34.3850759420397" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-85.7172680805959,25.9425379710199,133.5717578125,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Attività Flusso di dati.Paths[Output colonna derivata3]"
+          TopLeft="461.11834743849,142.843909519256">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="11.3859345625139,36.2641498190361"
+              Start="0,0"
+              End="11.3859345625139,28.7641498190361">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.132074909518" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.132074909518"
+                    Point2="0,18.132074909518"
+                    Point3="4,18.132074909518" />
+                  <mssgle:LineSegment
+                    End="7.38593456251391,18.132074909518" />
+                  <mssgle:CubicBezierSegment
+                    Point1="7.38593456251391,18.132074909518"
+                    Point2="11.3859345625139,18.132074909518"
+                    Point3="11.3859345625139,22.132074909518" />
+                  <mssgle:LineSegment
+                    End="11.3859345625139,28.7641498190361" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Lookup dim_post">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[Group_ID_18].[dim_post_IS]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Attività Flusso di dati\Origine fact_event_IS">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
